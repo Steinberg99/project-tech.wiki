@@ -16,7 +16,7 @@ Voor de features die ik op de [vorige pagina](https://github.com/Steinberg99/pro
 
 1. Wanneer ik met een match met een andere gebruiker heb,<br/> wil ik graag met hem kunnen chatten,<br/> zodat ik een “DogeDate” kan afspreken. 
 
-### Gekozen Job Story
+### Gekozen Job Story 
 
 Wanneer ik een ander huisdier een like geef,<br/> wil ik graag uit meerdere soorten likes kunnen kiezen,<br/> zodat ik mijn eerste indruk over het huisdier aan de andere gebruiker kan geven.
 
