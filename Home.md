@@ -1,1 +1,4 @@
-Heyo, dit is de wiki van mijn project! Hier vind je mijn concept en mijn technische onderbouwing. 
+Heyo, dit is de wiki van mijn project! Hier vind je het hele process dat DogeMeet tot stand heeft gebracht. Snuffel eens rond door deze wiki en wees niet bang om me een vraag te stellen als je die hebt :) 
+
+Cheers, 
+Stein

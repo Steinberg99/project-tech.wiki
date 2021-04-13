@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/Steinberg99/project-tech/wiki/concept)
+* [Mijn Concept](https://github.com/Steinberg99/project-tech/wiki/concept)
 * [Job Stories](https://github.com/Steinberg99/project-tech/wiki/story)
 * [Requirements](https://github.com/Steinberg99/project-tech/wiki/requirements)
 * [Interface](https://github.com/Steinberg99/project-tech/wiki/interface)
