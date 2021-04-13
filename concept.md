@@ -6,7 +6,7 @@ Met behulp van mijn website DogeMeet kunnen mensen met elkaar worden verbonden g
 
 Als gebruiker maak je een profiel aan voor je eigen huisdier. Je kan hierbij aangeven waar je graag met je huisdier loopt. De gebruiker krijgt de keuze uit een aantal parken, bossen, etc. bij hem in de buurt. 
 
-Gebaseerd op deze locaties krijgt hij huisdieren te zien van andere gebruikers. Op een soortgelijke manier als Tinder kan de gebruiker dan door deze huisdieren heen “swipen”. Wanneer twee gebruikers elkaars huisdieren een like hebben gegeven kunnen ze afspreken om samen met hun huisdieren op een “Doggydate” te gaan. 
+Gebaseerd op deze locaties krijgt hij huisdieren te zien van andere gebruikers. Op een soortgelijke manier als Tinder kan de gebruiker dan door deze huisdieren heen swipen. Wanneer twee gebruikers elkaars huisdieren een like hebben gegeven kunnen ze afspreken om samen met hun huisdieren op een “DogeDate” te gaan. 
 
 Het geven van een like kan op drie verschillende manieren. Honden zijn er immers in alle vormen en maten. Deze drie manieren zijn: 
 
