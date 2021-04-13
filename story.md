@@ -2,7 +2,7 @@
 
 Voor de features die ik op de [vorige pagina](https://github.com/Steinberg99/project-tech/wiki/concept) heb uitgelicht heb ik een aantal job stories geschreven: 
 
-1. Wanneer ik mijn account aanmaak,<br/> wil ik graag een aantal locaties aan mijn profiel toevoegen,</br> zodat ik alleen profielen tegenkom die dezelfde locaties hebben ingevuld.
+1. Wanneer ik mijn account aanmaak,<br/> wil ik graag een aantal locaties aan mijn profiel toevoegen,<br/> zodat ik alleen profielen tegenkom die dezelfde locaties hebben ingevuld.
 
 1. Wanneer ik mijn account aanmaak,<br/> wil ik graag een korte beschrijving en een aantal foto’s uploaden,<br/> zodat andere gebruikers een indruk krijgen over mijn huisdier.
 
