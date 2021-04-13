@@ -1,1 +1,1 @@
-Welcome to the project-tech wiki!
+Heyo, dit is de wiki van mijn project! Hier vind je mijn concept en mijn technische onderbouwing. 
