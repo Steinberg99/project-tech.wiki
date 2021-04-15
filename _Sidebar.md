@@ -5,6 +5,9 @@
 * [Interface](https://github.com/Steinberg99/project-tech/wiki/interface)
 * [Design & Styling](https://github.com/Steinberg99/project-tech/wiki/design)
 
+## Research Front-end
+* [Progressive enhancement](https://github.com/Steinberg99/project-tech/wiki/enhancement)
+
 ## Configuration
 * [Version Control](https://github.com/Steinberg99/project-tech/wiki/git)
 * [Text Editor](https://github.com/Steinberg99/project-tech/wiki/editor)
