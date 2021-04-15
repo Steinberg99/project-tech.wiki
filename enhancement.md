@@ -1,7 +1,5 @@
 # Progressive enhancement
 
-## Wat is progressive enhancement
-
 Door progressive enhancement toe te passen verzekert een developer dat zijn feature door zo veel mogelijk gebruikers gebruikt kan worden. De developer moet namelijk volgens deze methode verzekeren dan zijn feature werkt zonder CSS en client side JavaScript. Hij doet dit door te beginnen met het schrijven van de semantisch correcte HTML. Wanneer zijn feature zonder CSS en client side JavaScript nog steeds werkt kan hij door vrijwel alle users gebruikt worden. 
 
 Een pagina moet dus in deze drie stappen worden gemaakt: 
