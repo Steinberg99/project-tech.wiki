@@ -21,3 +21,5 @@ Voor de features die ik op de [vorige pagina](https://github.com/Steinberg99/pro
 Wanneer ik een ander huisdier een like geef,<br/> wil ik graag uit meerdere soorten likes kunnen kiezen,<br/> zodat ik mijn eerste indruk over het huisdier aan de andere gebruiker kan geven.
 
 De vijfde Job Story zou ik ook graag willen toevoegen, omdat deze Job Story en mijn gekozen Job Story in functionaliteit best veel op elkaar lijken. Ik doe dit natuurlijk alleen als ik hiervoor tijd over heb.
+
+Hiervoor moet de gebruiker een zoekactie kunnen uitvoeren zodat hij honden kan opzoeken die aan zijn criteria voldoen.
