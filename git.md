@@ -8,6 +8,8 @@ Tijdens dit project ga ik gebruik maken van het Version Control System [Git](htt
 
 # Mijn Git strategy
 
+Ik ga Git volledig gebruiken in een terminal. Meer hierover op de [command line](https://github.com/Steinberg99/project-tech/wiki/cli) pagina.
+
 ## Branches
 
 Tijdens het individuele onderdeel van dit project ga ik geen gebruik maken van branches, ik werk immers alleen al mijn feature. Na het individuele deel en wanneer het team onderdeel van dit project begint ga ik natuurlijk wel gebruik maken van branches.

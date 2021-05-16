@@ -13,6 +13,8 @@ Ik heb een aantal redenen waarom ik voor deze terminal kies:
 
 Al met al werkt de command line van Visual Studio Code exact hetzelfde als de reguliere terminal. Hij brengt echter een aantal extra voordelen met zich mee zoals hierboven staat beschreven. De uitstraling van de terminal maakt me verder niet zo bijzonder veel uit. Ik vind de standaard pompt van macOS wel prima.
 
+![Screenshot code editor](./images/screenshot_code_editor.png)
+
 ## Welke commando's ga ik gebruiken?
 
 Welke commando’s ga ik gebruiken?
