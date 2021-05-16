@@ -19,7 +19,7 @@ Tijdens het individuele onderdeel van dit project ga ik geen gebruik maken van b
 Ik ga tijdens het individuele deel van mijn project zo veel mogelijk commits proberen te maken. Elke commit die ik maak zal ik ook direct naar GitHub pushen. Voor het schrijven van de commit messages heb ik een aantal regels:
 
 - Mijn commit messages moeten beginnen met een hoofdletter.
-- Mijn commit messages moeten niet eindigen met een punt (deze vergeet ik nog best vaak :/).
+- Mijn commit messages moeten niet eindigen met een punt.
 - Mijn commit messages moeten informatief en straight to the point zijn.
 - Mijn commit messages mogen niet langer zijn dan maximaal twee zinnen.
 
@@ -29,7 +29,7 @@ Ik ga voor het maken van mijn commits de volgende commandos in deze volgorde geb
 
 1. Ik controleer eerst of ik in de terminal wel in de root folder van mijn project zit. Mocht dit niet zo zijn dan navigeer ik daar naar toe met het commando `cd`.
 1. `git add .` Hiermee voeg ik al mijn gewijzigde en nieuwe bestanden toe aan de zogenoemde staging. Hier staan al de bestanden en hun wijzigen die in de volgende commit mee moeten worden genomen.
-1. `git commit -m "Hier staat mijn commit message."` Door de bestanden die in de staging staan te committen zijn ze op een later moment in hun huidige fase terug te vinden.
+1. `git commit -m "Hier staat mijn commit message"` Door de bestanden die in de staging staan te committen zijn ze op een later moment in hun huidige fase terug te vinden.
 1. `git push` Met behulp van dit commando wordt mijn laatste commit naar mijn repository op GitHub upgeload.
 
 Voordat ik deze commits kan pushen moet ik natuurlijk eerst mijn lokale repository koppelen aan mijn repository op GitHub. Dit ga ik doen met het volgende command:
