@@ -22,7 +22,7 @@ Uit dit kleine onderzoek heb ik een aantal conclusies getrokken:
 - ESLint heeft meer standaard configuraties simpelweg omdat hij populairder is. Denk hierbij bijvoorbeeld aan de populaire [configuratie van AirBnB](https://www.npmjs.com/package/eslint-config-airbnb). Dit NPM pakketje heeft alleen al meer wekelijkse installaties dan JSHint.
 - De waarschuwingen in de command line van ESLint geven het probleem beter weer dan de waarschuwingen van JSHint.
 
-## Mijn gekoezen linter
+## Mijn gekozen linter
 
 Voor mijn JavaScript linter heb ik uiteindelijk gekozen voor ESLint. Uit mijn onderzoekje bleek dat deze linter beter was dan JSHint op een aantal vlakken, vandaar dat ik hiervoor heb gekozen. Ik heb ESLint als dev dependency geïnstalleerd in mijn project. Hierna heb ik de ESLint Visual Studio Code extensie geïnstalleerd waardoor ik live naar de waarschuwingen die ESLint geeft kan kijken. Ik heb ook een `.eslintrc.js` bestand aangemaakt waarin ik de settings van ESLint kan aanpassen. Ik heb echter tot nu toe nog geen settings aangepast in dit bestand.
 
