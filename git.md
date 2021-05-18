@@ -35,3 +35,7 @@ Ik ga voor het maken van mijn commits de volgende commandos in deze volgorde geb
 Voordat ik deze commits kan pushen moet ik natuurlijk eerst mijn lokale repository koppelen aan mijn repository op GitHub. Dit ga ik doen met het volgende command:
 
 - `git remote add https://github.com/Steinberg99/project-tech/`
+
+## Bronnen
+
+- Ayodeji, B. (2020, 6 maart). How to Write Good Commit Messages: A Practical Git Guide. FreeCodeCamp.Org. https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/

@@ -19,3 +19,8 @@ Gebruikers kunnen de profielen van andere gebruikers zien gebaseerd op hun eigen
 ## Conclusie
 
 Uit dit korte onderzoek blijkt dat vrijwel alle grote matchings applicaties werken met matches. Zodra twee gebruikers elkaar een like geven kunnen ze met elkaar chatten. Ze zijn dan in een gelegenheid om elkaar beter te leren kennen. Dit principe wil ik ook in mijn matchings applicatie gaan verwerken. Een gebruiker moet profielen kunnen vinden die aan zijn criteria voldoen om zo in contact te komen met andere gebruikers. Ik heb dit ook opgenomen in [mijn concept](https://github.com/Steinberg99/project-tech/wiki/concept) op de volgende pagina.
+
+## Bronnen
+
+- De Graaf, D. (2020, 20 oktober). Bumble. datingappkiezen.nl. https://www.datingappkiezen.nl/review/bumble/
+- De Graaf, D, (2020, 20 oktober). Happn. datingappkiezen.nl. https://www.datingappkiezen.nl/review/happn/

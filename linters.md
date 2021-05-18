@@ -38,3 +38,8 @@ Ik heb voor mijn code formatter gekozen voor Prettier. Net als ESLint was Pretti
     "arrowParens": "avoid" // Deze setting verwijdert de haakjes bij een arrow function die maar één parameter heeft.
 }
 ```
+
+## Bronnen
+
+- ESLint. (z.d.). Getting Started with ESLint. Geraadpleegd op 16 mei 2021, van https://eslint.org/docs/user-guide/getting-started
+- JSHint. (z.d.). JSHint Documentation. JSHint. Geraadpleegd op 16 mei 2021, van https://jshint.com/docs/

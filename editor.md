@@ -44,3 +44,7 @@ In de settings van Visual Studio Code heb ik ook een aantal dingen aangepast:
 - Ik heb Prettier mijn standaard formatter gemaakt.
 - Ik heb format on save aangezet, waardoor mijn code automatisch door prettier wordt gecorrigeerd bij het opslaan van een bestand.
 - Ik heb verder in mijn Prettier en ESLint settings een aantal dingen aangepast. Dit heb ik verder uitgelegd op de [linters](https://github.com/Steinberg99/project-tech/wiki/linters) pagina.
+
+## Bronnen
+
+- enkia. (z.d.). Tokyo Night. Visual Studio Marketplace. Geraadpleegd op 9 mei 2021, van https://marketplace.visualstudio.com/items?itemName=enkia.tokyo-night

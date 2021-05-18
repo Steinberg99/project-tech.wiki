@@ -176,3 +176,7 @@ function shouldSubmitButtonBeEnabled() {
   );
 }
 ```
+
+## Bronnen
+
+- McDermott, R. (z.d.). Clean code JavaScript. GitHub. Geraadpleegd op 18 mei 2021, van https://github.com/ryanmcdermott/clean-code-javascript
