@@ -30,7 +30,7 @@ Voor mijn JavaScript linter heb ik uiteindelijk gekozen voor ESLint. Uit mijn on
 
 Ik heb voor mijn code formatter gekozen voor Prettier. Net als ESLint was Prettier online goed aangeschreven en erg populair. Prettier was verder ook goed te gebruiken in combinatie met ESLint. Hij wordt bijvoorbeeld ook gebruikt in de [configuratie van AirBnB](https://www.npmjs.com/package/eslint-config-airbnb). Ik heb naderhand ook gerealiseerd dat prettier heel handig is bij het schrijven van markdown bestanden. Ik heb hem wederom als dev dependency en als extensie geïnstalleerd. Net als bij ESLint heb ik ook een `.prettierrc` bestand aangemaakt waar ik een aantal settings heb aangepast. Zo ziet mijn `.pretterrc` bestand er nu uit:
 
-```JavaScript
+```js
 {
     "semi": true, // Deze setting zorgt er voor dat na elke regel een puntkomma wordt neergezet.
     "singleQuote": true, // Deze setting vervangt al de dubbele quotes naar enkele quotes.
