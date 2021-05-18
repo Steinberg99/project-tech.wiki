@@ -30,9 +30,3 @@
 
 - [JavaScript concepts](https://github.com/Steinberg99/project-tech/wiki/javascript)
 - [Component](https://github.com/Steinberg99/project-tech/wiki/component)
-
-## Meta
-
-- [Feedback](https://github.com/Steinberg99/project-tech/wiki/feedback)
-- [Progress](https://github.com/Steinberg99/project-tech/wiki/progress)
-- [Resources](https://github.com/Steinberg99/project-tech/wiki/resources)
