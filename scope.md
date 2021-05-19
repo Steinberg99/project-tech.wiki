@@ -105,6 +105,10 @@ function nestedScope(boolean) {
 }
 ```
 
+## Scope chain
+
+De scope chain is de volgorde waarin JavaScript gaat zoeken naar een variabele. Er zal altijd eerst gekeken worden in huidige scope. Wordt de variabele hier niet gevonden? Dan kijkt JavaScript een laag dieper totdat de global scope wordt bereikt. Mocht de variable nu nog steeds niet gevonden zijn vindt er een error plaats.
+
 ## Bronnen
 
 - JavaScript Scope. (z.d.). W3Schools. Geraadpleegd op 19 mei 2021, van https://www.w3schools.com/js/js_scope.asp
