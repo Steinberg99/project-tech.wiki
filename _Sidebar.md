@@ -11,6 +11,10 @@
 
 - [Progressive enhancement](https://github.com/Steinberg99/project-tech/wiki/enhancement)
 - [Codeplan](https://github.com/Steinberg99/project-tech/wiki/codeplan)
+- [Scope](https://github.com/Steinberg99/project-tech/wiki/scope)
+- [Context](https://github.com/Steinberg99/project-tech/wiki/context)
+- [Closure](https://github.com/Steinberg99/project-tech/wiki/closure)
+- [Hoisting](https://github.com/Steinberg99/project-tech/wiki/hoisting)
 
 ## Configuration
 
