@@ -15,6 +15,7 @@
 - [Context](https://github.com/Steinberg99/project-tech/wiki/context)
 - [Closure](https://github.com/Steinberg99/project-tech/wiki/closure)
 - [Hoisting](https://github.com/Steinberg99/project-tech/wiki/hoisting)
+- [Bronnen](https://github.com/Steinberg99/project-tech/wiki/bronnen)
 
 ## Configuration
 
